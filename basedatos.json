@@ -1,0 +1,17 @@
+{
+  "productos": [
+    {
+      "id": "producto-ejemplo-1",
+      "nombre": "Nombre del producto ejemplo 1",
+      "categoria": "categoria-ejemplo",
+      "tiendas": [
+        {
+          "tienda": "TiendasGabriel.com",
+          "precio": 0,
+          "moneda": "HNL",
+          "url": "https://tiendasgabriel.com/"
+        }
+      ]
+    }
+  ]
+}
